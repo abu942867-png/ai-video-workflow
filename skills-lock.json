@@ -1,0 +1,237 @@
+{
+  "version": 2,
+  "skills": {
+    "3d-chladni-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "3d-chladni-render/SKILL.md",
+      "computedHash": "54436ee4de71b1248623f00a5dd650eb68099aa56c4d02007fae657470ccd76e",
+      "installMode": "copy"
+    },
+    "brand-launch-video-star": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "brand-launch-video-star/SKILL.md",
+      "computedHash": "b055ba1b66b48c8f354ef2b299b9a8029a1e69bebb2df9ce32020b7046ce7bf5",
+      "installMode": "copy"
+    },
+    "claude-typer": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "claude-typer/SKILL.md",
+      "computedHash": "3c807a11400cf3eaf0a986fe32e19e576240e00906012f5e68541848331aa610",
+      "installMode": "copy"
+    },
+    "colorize": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "colorize/SKILL.md",
+      "computedHash": "b1defb4dee26568837f2cde8a9b786790a268647de460eb4028ed21b7d8382c9",
+      "installMode": "copy"
+    },
+    "disney-animation-rule-skill": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "disney-animation-rule-skill/SKILL.md",
+      "computedHash": "969b4f4c297e9f35e491f92c1fb7a09af5938e3712232d0b6a9da085e6f6f701",
+      "installMode": "copy"
+    },
+    "fisheye-motion": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "fisheye-motion/SKILL.md",
+      "computedHash": "8d067dae331bd7258c1538a9dd5ce3ca1e5287b284dd707a984580a2bf12b575",
+      "installMode": "copy"
+    },
+    "light-spotlight-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "light-spotlight-render/SKILL.md",
+      "computedHash": "27af90313846dae3cee769395b399b212bf3b624ea264b5607622a81f9025878",
+      "installMode": "copy"
+    },
+    "perspective-illusion": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "perspective-illusion/SKILL.md",
+      "computedHash": "2b94ab3854b4b5b80eb259b5bf02eaf529d81a45ce2d4512001a35aa43de23d1",
+      "installMode": "copy"
+    },
+    "printed-curtain-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "printed-curtain-render/SKILL.md",
+      "computedHash": "26b8323712ef73c2035975be136080ea4c0935464d9195b18c6c77cf92eeb2a2",
+      "installMode": "copy"
+    },
+    "procedural-fish-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "procedural-fish-render/SKILL.md",
+      "computedHash": "e81810be1976273c93a34c9ef0015fd8bb577ad37f4315a66bd752a946b31aa2",
+      "installMode": "copy"
+    },
+    "remotion-3d-ticker": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "remotion-3d-ticker/SKILL.md",
+      "computedHash": "9406fa3d953a840204f1ac9c27a915fcf0ef4756be7da3a240d217875e419027",
+      "installMode": "copy"
+    },
+    "remotion-best-practices": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-best-practices/SKILL.md",
+      "computedHash": "269ff3a2eef0fcbb17e01ee5dbf1488438156e60091703f65932185fca239728",
+      "installMode": "copy"
+    },
+    "remotion-candlestick": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "remotion-candlestick/SKILL.md",
+      "computedHash": "1a3f6d9ce4d988c43f70609d835d161389fd1bd0a7e0568c450c824d1a22c1fe",
+      "installMode": "copy"
+    },
+    "remotion-captions": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-captions/SKILL.md",
+      "computedHash": "25753a6f91013f5f9141109173a5adb2313613dcd6a99ba6e47c1f1350d831c5",
+      "installMode": "copy"
+    },
+    "remotion-create": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-create/SKILL.md",
+      "computedHash": "c0efb53c12e6cd08b364179bac63f786d954be3a966972c3aa48a8994394bb94",
+      "installMode": "copy"
+    },
+    "remotion-docs": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-docs/SKILL.md",
+      "computedHash": "fc7ce0e9b7d1b847484f48fd9305e44463e2995b7d8a19aefef0fa81a12c93d9",
+      "installMode": "copy"
+    },
+    "remotion-elements": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-elements/SKILL.md",
+      "computedHash": "d5b32cd2c6085cde92750f0fc972288207e41adebfa755d23d18d98d5c7ebd5d",
+      "installMode": "copy"
+    },
+    "remotion-interactivity": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-interactivity/SKILL.md",
+      "computedHash": "29e92af8b1ba4ca89e939f5a8f52e5d257c69b1cc68ceb4576f9764d214176e2",
+      "installMode": "copy"
+    },
+    "remotion-license": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-license/SKILL.md",
+      "computedHash": "ebce324360283256ea60c30ed4251e8a72a6005f3f232ef6682706531c25a54d",
+      "installMode": "copy"
+    },
+    "remotion-maps": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-maps/SKILL.md",
+      "computedHash": "5d52ed6c043488eb570d3f925ea356de812d3d5214b27fdad68477e0c944441f",
+      "installMode": "copy"
+    },
+    "remotion-markup": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-markup/SKILL.md",
+      "computedHash": "7203452651b1edaafd61c74b3f350ea6ba2b6b03be6ea3d38fe1a0c998b313c6",
+      "installMode": "copy"
+    },
+    "remotion-multimedia": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-multimedia/SKILL.md",
+      "computedHash": "85fed69a46d8b49f2bb5e668f8884d3f7800e35253310013fdf276fe0db8dcbf",
+      "installMode": "copy"
+    },
+    "remotion-render": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-render/SKILL.md",
+      "computedHash": "7d25456c4bef616ed1abe735febb8a061408bee4eca6df0ac118b436db4c6707",
+      "installMode": "copy"
+    },
+    "remotion-saas": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-saas/SKILL.md",
+      "computedHash": "0cff6e20ac032e4aa2550aaec40f4bbaea0d24b27a6a3c8ee2f074c60a0cb9be",
+      "installMode": "copy"
+    },
+    "remotion-studio": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-studio/SKILL.md",
+      "computedHash": "4cc6a4cb0670acbf0b7ff48c7435f45e904d459cda05d91ec050fda975d95980",
+      "installMode": "copy"
+    },
+    "remotion-upgrade": {
+      "source": "remotion-dev/skills",
+      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "sourceType": "github",
+      "skillPath": "skills/remotion-upgrade/SKILL.md",
+      "computedHash": "ef70077c9c394e442e832f712cc919733220cd7e81fb1ab76052ead5a1aa65ca",
+      "installMode": "copy"
+    },
+    "ruler-progress-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "ruler-progress-render/SKILL.md",
+      "computedHash": "a79d3adfaa9955123c404bca90cdc45fddc3651606b5bbced86059d281c204dc",
+      "installMode": "copy"
+    },
+    "threejs-earth-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "threejs-earth-render/SKILL.md",
+      "computedHash": "af5f5ca3851b91ca8feb36cbbbedfcc93890214d0c114404015895e6e5da6661",
+      "installMode": "copy"
+    },
+    "wechat-2d-render": {
+      "source": "vibe-motion/skills",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "sourceType": "github",
+      "skillPath": "wechat-2d-render/SKILL.md",
+      "computedHash": "755b6037a521cdc2bf51c0b356bbdd8a5fbf3f5dc6ac1f1e56249e75f83e98a7",
+      "installMode": "copy"
+    }
+  }
+}

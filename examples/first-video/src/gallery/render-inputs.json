@@ -1,0 +1,14 @@
+{
+  "Relay": [
+    "core-kit/cueTiming.ts",
+    "core-kit/motion.ts",
+    "gallery/Relay.tsx",
+    "motion-kit/RunLengthRelay.tsx"
+  ],
+  "Press": [
+    "core-kit/cueTiming.ts",
+    "core-kit/motion.ts",
+    "gallery/Press.tsx",
+    "motion-kit/RunLengthPress.tsx"
+  ]
+}

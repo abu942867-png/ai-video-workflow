@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "scope": "*/remotion工程/src/scenes/**/*.tsx",
+  "projects": [],
+  "decisions": []
+}

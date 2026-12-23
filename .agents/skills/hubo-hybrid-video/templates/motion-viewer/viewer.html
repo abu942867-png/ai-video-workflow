@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file: data:; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>动效手册 · 横屏视频</title>
+<style><!--STYLE--></style>
+</head>
+<body>
+<header>
+  <div class="container mast">
+    <a class="brand" href="#gallery" aria-label="动效手册首页">
+      <svg viewBox="0 0 52 42" width="44" height="36" aria-hidden="true">
+        <path d="M2 9V33M10 5V37M18 1V41" fill="none" stroke="currentColor" stroke-width="3"/>
+        <circle cx="34" cy="21" r="17" fill="#EC592D"/>
+        <path d="M30 13V29L42 21Z" fill="#FAF8F1"/>
+      </svg>动效手册
+    </a>
+    <nav aria-label="手册目录">
+      <a href="#gallery" data-tab="gallery">选动效</a>
+      <a href="#references" data-tab="references">查原片</a>
+      <a href="#history" data-tab="history">看记录</a>
+      <a href="https://github.com/abu942867-png/ai-video-workflow" target="_blank" rel="noopener">使用说明 ↗</a>
+    </nav>
+    <button class="pairLink" id="compare"><span aria-hidden="true">◫</span> 同一句，两种拍法</button>
+  </div>
+</header>
+<main class="container">
+  <section id="gallery">
+    <div class="intro">
+      <h1>想把什么讲清楚？</h1>
+      <label class="search"><span class="sr">搜索动效</span>
+        <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2.4" fill="none"/><path d="M15 15L22 22" stroke="currentColor" stroke-width="2.4"/></svg>
+        <input type="search" autocomplete="off" id="query" placeholder="试试「三个步骤」「突然变贵」">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <div class="bar">
+      <div class="chips" id="needs" aria-label="按用途筛选"></div>
+      <select id="layer" aria-label="按复用层级筛选">
+        <option value="">全部层级</option><option>基础能力</option><option>单项动效</option><option>组合镜头</option><option>导演用法</option>
+      </select>
+    </div>
+    <div id="stage"></div>
+    <div id="shelf">
+      <div class="row shelfTitle">
+        <h2 id="count" aria-live="polite"></h2>
+        <div class="tools">
+          <label><input type="checkbox" id="fresh" checked> 避开近期主视觉</label>
+          <label><input type="checkbox" id="callback"> 本片回访</label>
+          <button class="bare" id="reset">清空筛选</button>
+        </div>
+      </div>
+      <div id="cards" class="cards"></div>
+    </div>
+  </section>
+  <section id="references" hidden>
+    <div class="intro">
+      <h1>回到原片看动作</h1>
+      <label class="search"><span class="sr">搜索参考镜头</span>
+        <input id="shotQuery" type="search" placeholder="搜片名、原文、明暗、镜号或来源 ID">
+        <kbd>/</kbd>
+      </label>
+    </div>
+    <div id="sourceFilters" class="row">
+      <select id="source" aria-label="选择参考片"></select>
+      <select id="reviewed" aria-label="选择切点来源">
+        <option value="">全部切点</option><option value="reviewed">复核优先</option><option value="automatic">仅自动切点</option>
+      </select>
+      <span id="shotCount"></span>
+    </div>
+    <div class="shotDesk"><article id="shotDetail"></article><div id="shotList" aria-label="镜头列表"></div></div>
+  </section>
+  <section id="history" hidden>
+    <div class="intro"><h1>哪些镜头用过了？</h1></div>
+    <div id="usage"></div>
+  </section>
+</main>
+<footer class="container" id="footer"></footer>
+<dialog id="detail" aria-label="动效详情">
+  <div class="modalHead row"><h2 id="dialogTitle"></h2><button class="bare close" aria-label="关闭窗口" id="dismiss">×</button></div>
+  <div id="content"></div>
+</dialog>
+<div role="status" id="toast" hidden></div>
+<script type="application/json" id="db"><!--DATA--></script>
+<script>
+<!--SEARCH-->
+<!--SCRIPT-->
+</script>
+</body>
+</html>

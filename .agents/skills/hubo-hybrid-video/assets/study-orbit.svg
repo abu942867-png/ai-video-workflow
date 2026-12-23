@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <radialGradient id="space" cx=".45" cy=".46" r=".7"><stop stop-color="#334357"/><stop offset="1" stop-color="#0A111E"/></radialGradient>
+    <radialGradient id="planet" cx=".34" cy=".22" r=".78"><stop stop-color="#FCEFC2"/><stop offset=".48" stop-color="#C59A5C"/><stop offset=".69" stop-color="#815439"/><stop offset="1" stop-color="#0A1626"/></radialGradient>
+    <pattern id="stars" width="294" height="231" patternUnits="userSpaceOnUse"><path fill="#E8EFD7" opacity=".78" d="M39 93h2v2h-2zM277 86h3v3h-3zM162 195h2v2h-2zM57 173h1v1h-1zM101 31h2v2h-2zM217 62h3v2h-3zM237 145h2v2h-2zM85 128h2v2h-2zM175 111h1v1h-1z"/></pattern>
+  </defs>
+  <path fill="url(#space)" d="M0 0H1200V800H0Z"/><path fill="url(#stars)" d="M0 0H1200V800H0Z"/>
+  <g fill="none" stroke="#B49A76" stroke-width="1.3" opacity=".72">
+    <circle cx="600" cy="390" r="330"/><circle cx="600" cy="390" r="316" stroke-width="14" stroke-dasharray="1 8"/>
+    <path d="M600 19V779M57 390H1143" stroke-dasharray="5 6"/>
+    <ellipse cx="600" cy="390" rx="528" ry="270" transform="rotate(-24 600 390)"/>
+  </g>
+  <g transform="translate(600 390) rotate(-24)">
+    <ellipse rx="390" ry="91" fill="none" stroke="#D3B477" stroke-width="19"/>
+    <ellipse rx="342" ry="75" fill="none" stroke="#655C4C" stroke-width="50"/>
+    <ellipse rx="342" ry="75" fill="none" stroke="#DDB877" stroke-width="11"/>
+    <circle r="214" fill="url(#planet)"/>
+    <path d="M-390 0A390 91 0 0 0 390 0" fill="none" stroke="#D3B477" stroke-width="19"/>
+    <path d="M-342 0A342 75 0 0 0 342 0" fill="none" stroke="#655C4C" stroke-width="50"/>
+    <path d="M-342 0A342 75 0 0 0 342 0" fill="none" stroke="#E4CAA0" stroke-width="11"/>
+  </g>
+  <circle cx="816" cy="118" r="26" fill="url(#planet)"/>
+</svg>

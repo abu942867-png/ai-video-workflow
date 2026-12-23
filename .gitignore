@@ -1,0 +1,106 @@
+# Workspace temporary and runtime caches
+.singleline-work/
+.it-v7/
+.remotion/
+
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large video files & downloaded reference caches
+*.mp4
+# Keep the small, silent H.264 examples in the workflow kit
+!/00_全局制作规范与Skill库/06_动效浏览器/media/*.mp4
+/.agents/skills/hubo-video-reviewer/anchors/*
+!/.agents/skills/hubo-video-reviewer/anchors/ANCHOR_MANIFEST.md
+*.mov
+*.mkv
+*.avi
+**/ref_douyin/
+**/remotion工程/out/
+**/remotion工程/work/inc_bundle/
+**/remotion工程/work/inc_cache/
+**/remotion工程/work/cover_bundle/
+**/remotion工程/work/style_bundle/
+**/remotion工程/work/audio_mix/
+**/remotion工程/work/sfx_pool/
+**/remotion工程/work/sfx_custom/
+**/remotion工程/work/qa_stills/
+**/remotion工程/work/qa_fix/
+**/remotion工程/work/word_align/*.wav
+**/remotion工程/public/media/*.wav
+**/remotion工程/public/media/aroll_frames/
+**/remotion工程/public/aroll_frames/
+**/raw_transcript/*.wav
+
+# Large rendered audio mastering outputs
+**/音频混音母带/*.wav
+**/*终版音轨*.wav
+**/*终版混音母带*.wav
+
+# Reference video breakdown heavy image caches
+**/*_breakdown/shots/
+**/*_breakdown/sheet*.jpg
+**/*_breakdown/detail_*.jpg
+**/*_breakdown/shots_overview.jpg
+**/*_breakdown/videos/
+**/*_breakdown/frames_*/
+**/*_breakdown/auto_runs/*/shots/
+**/*_breakdown/auto_runs/*/sheet*.jpg
+**/*_breakdown/auto_runs/*/detail_*.jpg
+**/*_breakdown/auto_runs/*/frames_*/
+**/*_breakdown/douyin_detail.json
+
+# Extracted sequence caches & large QA frame caches
+**/remotion工程/public/seq/
+**/remotion工程/public/fx/*_seq/
+**/02_原始素材与粗剪/**/*.wav
+**/02_原始素材与粗剪/raw_preview_frames/
+**/03_分镜规范与参考/Gate2_*/
+**/03_分镜规范与参考/Gate3_*/
+**/03_分镜规范与参考/qa_audit*/frames_1fps/
+
+# Optional upstream downloads, episode work and private inputs
+/.agents/skills/*/
+!/.agents/skills/hubo-hybrid-video/
+!/.agents/skills/hubo-video-reviewer/
+!/.agents/skills/preference-distiller/
+/examples/first-video/out/
+/examples/first-video/node_modules/
+/练习-*/
+/本期/
+/参考视频拆解/*
+!/参考视频拆解/README.md
+!/参考视频拆解/reference_index.json
+**/通用封面参考与人像底库/*
+!**/通用封面参考与人像底库/README_放入你的棚拍人像.md
+**/01_成片与封面/
+**/02_原始素材与粗剪/
+**/03_分镜规范与参考/
+**/04_历史备份/
+**/remotion工程/
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.fcpxml
+*.pem
+*.key
