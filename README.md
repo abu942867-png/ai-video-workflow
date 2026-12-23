@@ -2,7 +2,7 @@
 
 把一段口播做成观众看得懂的横屏视频。你提供选题、原声和素材，让能读写本地文件的 AI 助手按阶段做粗剪、对齐字幕、写 Remotion 动效、组织审片，再做混音、封面和发布文案。
 
-**[在线试播 31 个动效](https://abu942867-png.github.io/ai-video-workflow/)　·　[下载完整 ZIP](https://github.com/abu942867-png/ai-video-workflow/archive/refs/heads/main.zip)　·　[安装与排错](docs/setup.md)　·　[第一期怎么做](docs/first-video.md)**
+**[在线试播 31 个动效](https://abu942867-png.github.io/ai-video-workflow/)　·　[工作流全图](#工作流全图)　·　[下载完整 ZIP](https://github.com/abu942867-png/ai-video-workflow/archive/refs/heads/main.zip)　·　[安装与排错](docs/setup.md)　·　[第一期怎么做](docs/first-video.md)**
 
 ## 一句话，试两种拍法
 
@@ -43,6 +43,14 @@
 3. **交给没看过分镜的人审。** 先看画面、原声和字幕，记下具体秒数，再决定改哪里。工具能查帧数和切点，镜头是否说清楚仍要看实际播放。
 4. **画面与字幕确认后再做声音。** 给人声留空间，加入拟音、配乐，导出后复听。最后按需准备 3:4、4:3、16:9 三张封面和两条标题。
 5. **下次接着做。** 记录已确认的选择、待改区间、下一步。只有明确反馈才转成可复用的偏好。
+
+### 工作流全图
+
+从左到右看制作、独立盲审和创作者确认。红色虚线标出需要返修时退回哪一步。点击图片可查看 3200 × 4320 原图。
+
+[![横屏科普视频 AI 工作流 v3.2，展示创意预审、样片盲审、全片盲审及返修路径](docs/workflow-v3.2.png)](https://raw.githubusercontent.com/abu942867-png/ai-video-workflow/main/docs/workflow-v3.2.png)
+
+图中 36 个技能包括 3 个内置技能和 [33 个可选扩展](docs/extensions.md)。图中的 7 段审片标杆需[自行准备](.agents/skills/hubo-video-reviewer/anchors/ANCHOR_MANIFEST.md)。
 
 ## 包里有什么？
 
